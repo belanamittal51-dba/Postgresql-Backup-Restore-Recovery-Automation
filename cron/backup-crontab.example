@@ -1,0 +1,4 @@
+# Example daily run at 01:30. Test script manually before scheduling.
+# Install/edit with: crontab -e
+30 1 * * * /home/postgres/project/scripts/backup_db.sh
+# Review backup logs, cron status, disk capacity, and job exit status regularly.
